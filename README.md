@@ -44,14 +44,14 @@ explore alternative approaches to adaptive music design, and develop your indivi
 
 ## Technical Features
 
-	ExtractionTool (v1.0) — scans the game's `.vfx` archives, categorizes resources by type,
+- ExtractionTool (v1.0) — scans the game's `.vfx` archives, categorizes resources by type,
 allows you to search and filter them, export selected files, and preview audio using an external media player.
 
-	ConversionTool (v1.0) — analyzes original and replacement audio files using FFprobe/FFmpeg,
+- ConversionTool (v1.0) — analyzes original and replacement audio files using FFprobe/FFmpeg,
 automatically matches files by name (regardless of file extension), performs two-pass loudness normalization, 
 and saves the results as `.vba` files (OGG/Vorbis container). Generates analysis reports and final output analysis.
 
-	InceptionTool (v1.0) — uses export metadata and prepared `.vba` files to create `.vfx`/`.vfs0` patches,
+- InceptionTool (v1.0) — uses export metadata and prepared `.vba` files to create `.vfx`/`.vfs0` patches,
 installs them into the game directory with automatic backups, and provides functionality for restoring original files.
 
 The interfaces support both Russian and English, with dark and light themes available.
