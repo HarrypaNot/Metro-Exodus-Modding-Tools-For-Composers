@@ -1,6 +1,6 @@
 # Metro Exodus Modding Tools For Composers v1.0
 
-Copyright © 2026 HarrypaNot Production. All rights reserved.
+Copyright © 2026 HarrypaNot Production.
 
 This project is an independent fan-made development and is not affiliated with or endorsed by 4A Games or Deep Silver.
 All rights to the names and trademarks used belong to their respective owners.
