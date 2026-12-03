@@ -29,13 +29,13 @@ between different musical states — and then try to reproduce this approach usi
 
 This allows you to go through virtually the entire creative and technical workflow:
 
-• Study the original musical material, its technical specifications, structure, dynamics, and organizational principles.
-• Understand the structure of adaptive music and the relationships between its states:
+- Study the original musical material, its technical specifications, structure, dynamics, and organizational principles.
+- Understand the structure of adaptive music and the relationships between its states:
 Ambient/Tension/Action, their respective functions, and how they behave within the game environment.
-• Create your own musical elements and prepare them according to the requirements of the game's audio pipeline
+- Create your own musical elements and prepare them according to the requirements of the game's audio pipeline
 and the specified technical parameters.
-• Integrate your audio material into the game project and test how it interacts with in-game events.
-• Compare the results with the original, identify shortcomings, and refine your own production
+- Integrate your audio material into the game project and test how it interacts with in-game events.
+- Compare the results with the original, identify shortcomings, and refine your own production
 through an iterative workflow.
 
 At the same time, there is absolutely no need to aim for an exact reproduction of the original developers' solutions. 
@@ -44,25 +44,25 @@ explore alternative approaches to adaptive music design, and develop your indivi
 
 ## Technical Features
 
-	**ExtractionTool (v1.0)** — scans the game's `.vfx` archives, categorizes resources by type,
+	ExtractionTool (v1.0) — scans the game's `.vfx` archives, categorizes resources by type,
 allows you to search and filter them, export selected files, and preview audio using an external media player.
 
-	**ConversionTool (v1.0)** — analyzes original and replacement audio files using FFprobe/FFmpeg,
+	ConversionTool (v1.0) — analyzes original and replacement audio files using FFprobe/FFmpeg,
 automatically matches files by name (regardless of file extension), performs two-pass loudness normalization, 
 and saves the results as `.vba` files (OGG/Vorbis container). Generates analysis reports and final output analysis.
 
-	**InceptionTool (v1.0)** — uses export metadata and prepared `.vba` files to create `.vfx`/`.vfs0` patches,
+	InceptionTool (v1.0) — uses export metadata and prepared `.vba` files to create `.vfx`/`.vfs0` patches,
 installs them into the game directory with automatic backups, and provides functionality for restoring original files.
 
 The interfaces support both Russian and English, with dark and light themes available.
 
 ## Requirements
 
-• Python 3 with `tkinter` installed.
-• `github.com/cobaltmods/CobaltMetroModTools` — required for reading and building game archives.
-• **FFmpeg** and **FFprobe** — required for audio analysis and conversion. Specify the paths to their
+- Python 3 with `tkinter` installed.
+- `github.com/cobaltmods/CobaltMetroModTools` — required for reading and building game archives.
+- **FFmpeg** and **FFprobe** — required for audio analysis and conversion. Specify the paths to their
 executable files in the ExtractionTool settings.
-• Access to the installed Metro Exodus game directory, with read/write permissions for the relevant folders.
+- Access to the installed Metro Exodus game directory, with read/write permissions for the relevant folders.
 
 ## Recommended Workflow
 
@@ -80,14 +80,14 @@ and replacement files, verify the matches, and perform the conversion using the 
 
 ## Files and Directories
 
-• `Exported_Resources/` — extracted resources and export metadata.
-• `Converted_Resources/` — converted audio replacement files (`.vba`).
-• `Reports/` — analysis and conversion reports.
-• `Built_Mods/` — built mod files and build manifests.
-• `.metro_mod_backups/` — backups of game files and installation manifests.
-• `settings.json` — application settings stored in the user's configuration directory.
+-  `Exported_Resources/` — extracted resources and export metadata.
+- `Converted_Resources/` — converted audio replacement files (`.vba`).
+- `Reports/` — analysis and conversion reports.
+- `Built_Mods/` — built mod files and build manifests.
+- `.metro_mod_backups/` — backups of game files and installation manifests.
+-  `settings.json` — application settings stored in the user's configuration directory.
 
 ## Important Notes
 
-- `ConversionTool` and `InceptionTool` share the settings file created by ExtractionTool.
+`ConversionTool` and `InceptionTool` share the settings file created by ExtractionTool.
 On the first launch, open ExtractionTool first and save the settings.
